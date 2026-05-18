@@ -1,0 +1,110 @@
+[
+    {
+        "merged": "com.nammamistri.app-debug-36:/drawable_result_row_bg.xml.flat",
+        "source": "com.nammamistri.app-main-38:/drawable/result_row_bg.xml"
+    },
+    {
+        "merged": "com.nammamistri.app-debug-36:/drawable_ic_labor.xml.flat",
+        "source": "com.nammamistri.app-main-38:/drawable/ic_labor.xml"
+    },
+    {
+        "merged": "com.nammamistri.app-debug-36:/layout_fragment_calculator.xml.flat",
+        "source": "com.nammamistri.app-main-38:/layout/fragment_calculator.xml"
+    },
+    {
+        "merged": "com.nammamistri.app-debug-36:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.nammamistri.app-main-38:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.nammamistri.app-debug-36:/layout_fragment_labor.xml.flat",
+        "source": "com.nammamistri.app-main-38:/layout/fragment_labor.xml"
+    },
+    {
+        "merged": "com.nammamistri.app-debug-36:/layout_item_photo.xml.flat",
+        "source": "com.nammamistri.app-main-38:/layout/item_photo.xml"
+    },
+    {
+        "merged": "com.nammamistri.app-debug-36:/drawable_ic_photo_placeholder.xml.flat",
+        "source": "com.nammamistri.app-main-38:/drawable/ic_photo_placeholder.xml"
+    },
+    {
+        "merged": "com.nammamistri.app-debug-36:/xml_file_paths.xml.flat",
+        "source": "com.nammamistri.app-main-38:/xml/file_paths.xml"
+    },
+    {
+        "merged": "com.nammamistri.app-debug-36:/drawable_ic_photos.xml.flat",
+        "source": "com.nammamistri.app-main-38:/drawable/ic_photos.xml"
+    },
+    {
+        "merged": "com.nammamistri.app-debug-36:/menu_menu_calculator.xml.flat",
+        "source": "com.nammamistri.app-main-38:/menu/menu_calculator.xml"
+    },
+    {
+        "merged": "com.nammamistri.app-debug-36:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.nammamistri.app-main-38:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.nammamistri.app-debug-36:/color_bottom_nav_color.xml.flat",
+        "source": "com.nammamistri.app-main-38:/color/bottom_nav_color.xml"
+    },
+    {
+        "merged": "com.nammamistri.app-debug-36:/layout_activity_main.xml.flat",
+        "source": "com.nammamistri.app-main-38:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.nammamistri.app-debug-36:/layout_item_material_rate.xml.flat",
+        "source": "com.nammamistri.app-main-38:/layout/item_material_rate.xml"
+    },
+    {
+        "merged": "com.nammamistri.app-debug-36:/layout_activity_add_wage.xml.flat",
+        "source": "com.nammamistri.app-main-38:/layout/activity_add_wage.xml"
+    },
+    {
+        "merged": "com.nammamistri.app-debug-36:/layout_dialog_save_photo.xml.flat",
+        "source": "com.nammamistri.app-main-38:/layout/dialog_save_photo.xml"
+    },
+    {
+        "merged": "com.nammamistri.app-debug-36:/layout_fragment_photos.xml.flat",
+        "source": "com.nammamistri.app-main-38:/layout/fragment_photos.xml"
+    },
+    {
+        "merged": "com.nammamistri.app-debug-36:/drawable_wage_badge_bg.xml.flat",
+        "source": "com.nammamistri.app-main-38:/drawable/wage_badge_bg.xml"
+    },
+    {
+        "merged": "com.nammamistri.app-debug-36:/menu_bottom_nav_menu.xml.flat",
+        "source": "com.nammamistri.app-main-38:/menu/bottom_nav_menu.xml"
+    },
+    {
+        "merged": "com.nammamistri.app-debug-36:/layout_activity_add_worker.xml.flat",
+        "source": "com.nammamistri.app-main-38:/layout/activity_add_worker.xml"
+    },
+    {
+        "merged": "com.nammamistri.app-debug-36:/layout_item_wage_entry.xml.flat",
+        "source": "com.nammamistri.app-main-38:/layout/item_wage_entry.xml"
+    },
+    {
+        "merged": "com.nammamistri.app-debug-36:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.nammamistri.app-main-38:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "com.nammamistri.app-debug-36:/drawable_ic_calculator.xml.flat",
+        "source": "com.nammamistri.app-main-38:/drawable/ic_calculator.xml"
+    },
+    {
+        "merged": "com.nammamistri.app-debug-36:/layout_item_worker.xml.flat",
+        "source": "com.nammamistri.app-main-38:/layout/item_worker.xml"
+    },
+    {
+        "merged": "com.nammamistri.app-debug-36:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.nammamistri.app-main-38:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.nammamistri.app-debug-36:/layout_activity_rates.xml.flat",
+        "source": "com.nammamistri.app-main-38:/layout/activity_rates.xml"
+    },
+    {
+        "merged": "com.nammamistri.app-debug-36:/drawable_circle_avatar_bg.xml.flat",
+        "source": "com.nammamistri.app-main-38:/drawable/circle_avatar_bg.xml"
+    }
+]

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Bottom navigation menu items -->
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Tab 1: Material Calculator -->
+    <item
+        android:id="@+id/nav_calculator"
+        android:icon="@drawable/ic_calculator"
+        android:title="Calculator" />
+
+    <!-- Tab 2: Labor Diary -->
+    <item
+        android:id="@+id/nav_labor"
+        android:icon="@drawable/ic_labor"
+        android:title="Labor" />
+
+    <!-- Tab 3: Site Photos -->
+    <item
+        android:id="@+id/nav_photos"
+        android:icon="@drawable/ic_photos"
+        android:title="Photos" />
+
+</menu>

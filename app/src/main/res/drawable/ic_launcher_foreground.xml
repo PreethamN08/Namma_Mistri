@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App launcher icon foreground - hard hat / construction symbol -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Hard hat shape -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,20 C38,20 25,33 25,49 L25,55 L83,55 L83,49 C83,33 70,20 54,20 Z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M20,55 L88,55 L88,65 C88,67 86,69 84,69 L24,69 C22,69 20,67 20,65 Z"/>
+    <!-- Letter M for Mistri -->
+    <path
+        android:fillColor="#E65100"
+        android:pathData="M38,75 L38,90 L43,90 L43,80 L49,87 L55,80 L55,90 L60,90 L60,75 L55,75 L49,82 L43,75 Z"/>
+</vector>

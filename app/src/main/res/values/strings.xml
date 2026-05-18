@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NammaMistri</string>
+    <string name="tab_calculator">Calculator</string>
+    <string name="tab_labor">Labor</string>
+    <string name="tab_photos">Photos</string>
+    <string name="nav_rates">Rates</string>
+</resources>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Color state list for bottom navigation icons and text -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Selected state: primary orange -->
+    <item android:color="@color/primary" android:state_checked="true" />
+    <!-- Default state: grey -->
+    <item android:color="@color/nav_unselected" />
+</selector>

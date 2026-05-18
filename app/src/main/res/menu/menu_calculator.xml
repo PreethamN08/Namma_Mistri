@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Toolbar menu for calculator screen - shows Rates button -->
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/action_rates"
+        android:title="Rates"
+        android:icon="@android:drawable/ic_menu_edit"
+        app:showAsAction="ifRoom|withText" />
+
+</menu>
